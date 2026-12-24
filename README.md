@@ -1,2 +1,7 @@
-# hear-clear-web
-HearClear browser client published for GitHub Pages. Source stays in the private hear-clear repository.
+# HearClear web
+
+Published browser build of HearClear, an assistive listening companion. This is not a medical device.
+
+Open: https://atirek-pothiwala.github.io/hear-clear-web/
+
+The application source is maintained separately. This repository contains only the static files GitHub Pages serves.
